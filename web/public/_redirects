@@ -35,3 +35,10 @@
 # chapter URL is live and indexed, so it 301s to the name it now has.
 /chapters/strays  /chapters/normalization/ 301
 /chapters/strays/ /chapters/normalization/ 301
+
+# Renamed 2026-11-24: the two coinages that carried a slur and a crude pun.
+# The pattern is unchanged; the name now describes the pattern.
+/species/freetard           /species/freeclaimant/  301
+/species/freetard/          /species/freeclaimant/  301
+/species/ragesturbationist  /species/angrineer/     301
+/species/ragesturbationist/ /species/angrineer/     301

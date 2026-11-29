@@ -1384,6 +1384,14 @@ export const unreleased = [
     "summary": "Using a single personal story as though it outweighed systematic evidence about the same question."
   },
   {
+    "term": "Angrineer",
+    "slug": "angrineer",
+    "path": "/species/angrineer/",
+    "kind": "species",
+    "kindLabel": "Species",
+    "summary": "The pattern of producing anger as a product: the segment timed to the break, the grievance renewed on schedule, the remedy never named."
+  },
+  {
     "term": "Appeal to authority",
     "slug": "appeal-to-authority",
     "path": "/fallacies/appeal-to-authority/",
@@ -1688,9 +1696,9 @@ export const unreleased = [
     "summary": "The procedural power of a legislative minority to stop the body from acting by refusing to stop talking - a capability of the seat rather..."
   },
   {
-    "term": "Freetard",
-    "slug": "freetard",
-    "path": "/species/freetard/",
+    "term": "Freeclaimant",
+    "slug": "freeclaimant",
+    "path": "/species/freeclaimant/",
     "kind": "species",
     "kindLabel": "Species",
     "summary": "The pattern of invoking a right without its text: liberty asserted as a mood, then applied to a rule the speaker has not read."
@@ -1918,14 +1926,6 @@ export const unreleased = [
     "kind": "fallacy",
     "kindLabel": "Fallacy",
     "summary": "Repeating a claim with confidence as though repetition were support, and treating objection as noise."
-  },
-  {
-    "term": "Ragesturbationist",
-    "slug": "ragesturbationist",
-    "path": "/species/ragesturbationist/",
-    "kind": "species",
-    "kindLabel": "Species",
-    "summary": "The pattern of producing anger as a product: the segment timed to the break, the grievance renewed on schedule, the remedy never named."
   },
   {
     "term": "Receiptbomb",
