@@ -64,9 +64,11 @@ const MIN_FRONT_DOOR_WORDS = 40
 const VERDICT_WORD = /\b(textbook|peak|pure|seasoned|full[- ]time|a true)\b/i
 const PERSON_WORD = /\b(he|she|him|her|his|hers|himself|herself)\b/i
 
-// Short by design, and only words the guide cannot use in its own voice
-// whatever the entry is about. The boundary is load-bearing: `retardant` is a
-// fire regulation and does not match `retard`.
+// A deny-list, not vocabulary. These are the words the guide refuses, listed
+// here so the check can catch them: nothing in the guide quotes them and no
+// entry should. Short by design, and only words that cannot be justified in
+// the guide's own voice whatever the entry is about. The boundary is
+// load-bearing: `retardant` is a fire regulation and does not match `retard`.
 const SLUR = /\b(retard(ed|s)?|spastic|moron(s|ic)?|imbecile|tranny|faggot(s)?|nigger|kike|wetback|chink)\b/i
 
 // Exemptions are reviewed, not inferred: each one is a human decision that the
