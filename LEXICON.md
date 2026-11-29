@@ -22,7 +22,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 
 - [I. Performative Identity & Weaponized Liberty](#i-performative-identity--weaponized-liberty)
   - [1. Playtriot](#1-playtriot)
-  - [2. Freetard](#2-freetard)
+  - [2. Freeclaimant](#2-freeclaimant)
   - [3. LARPtarian](#3-larptarian)
   - [4. Critizen](#4-critizen)
   - [5. Sabotriot](#5-sabotriot)
@@ -127,7 +127,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 - [IV. Fearmongering, Grift & Algorithmic Radicalization](#iv-fearmongering-grift--algorithmic-radicalization)
   - [102. Xenophobricator](#102-xenophobricator)
   - [103. Dramagogue](#103-dramagogue)
-  - [104. Ragesturbationist](#104-ragesturbationist)
+  - [104. Angrineer](#104-angrineer)
   - [105. Martyrholic](#105-martyrholic)
   - [106. Algodemic](#106-algodemic)
   - [107. Plutomartyr](#107-plutomartyr)
@@ -248,9 +248,9 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 
 ---
 
-### 2. Freetard
-*(noun)* `/ˈfriː.tɑːrd/` - *species*  
-*Blend of "free" + "retard" [verb: to delay, hinder, or impede progress]*
+### 2. Freeclaimant
+*(noun)* `/ˈfriː.kleɪ.mənt/` - *species*  
+*Blend of "free" + "claimant" - one who asserts a freedom as a claim and leaves the text for someone else to produce*
 
 **Occasion:** A rule that applies to everyone, and a person who has just found out it applies to them.  
 **Call:** "It's a free country."  
@@ -261,8 +261,8 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 2. It works because rights are real and specific, so a claim that sounds like one is hard to refuse in public - and the specificity only appears when somebody asks which clause.
 
 * **Etymology & Usage Note:** Derived from the traditional verb *retard* (as in *fire-retardant*), signifying an understanding of freedom actively slowed or stunted by external agendas. Because the suffix *-tard* is commonly used online as an ableist slur, readers unfamiliar with this specific root framing may still interpret the word as derogatory without context.
-* **Example:** *"Because his view of liberty was completely **retarded** by partisan talking points, the **freetard** argued that endangering his neighbors was his constitutional right."*
-* **Easily confused with:** *Critizen* - The freetard wants no rules; the critizen insists there already are none that apply to him.
+* **Example:** *"A rule that applies to everyone, met with a right nobody can quote: the **freeclaimant** asserts the freedom as a mood and leaves the text for somebody else to find."*
+* **Easily confused with:** *Critizen* - The freeclaimant wants no rules; the critizen insists there already are none that apply to him.
 * **Commits:** [*Appeal to nature*](#25-appeal-to-nature), [*Two wrongs make a right*](#96-two-wrongs-make-a-right)
 * **Related Terms:** [*LARPtarian*](#3-larptarian), [*Playtriot*](#1-playtriot)
 
@@ -283,7 +283,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"Posting about 'living off the grid' from a climate-controlled suburb with municipal water and paved roads is peak **LARPtarian** behaviour."*
 * **Easily confused with:** *Playtriot* - The LARPtarian can name the rifle's caliber; the playtriot can only name the flag's manufacturer.
 * **Commits:** [*No true Scotsman*](#23-no-true-scotsman), [*Appeal to tradition*](#24-appeal-to-tradition), [*Appeal to the stone*](#161-appeal-to-the-stone), [*Survivorship bias*](#134-survivorship-bias)
-* **Related Terms:** [*Critizen*](#4-critizen), [*Bootcurious*](#73-bootcurious), [*Freetard*](#2-freetard)
+* **Related Terms:** [*Critizen*](#4-critizen), [*Bootcurious*](#73-bootcurious), [*Freeclaimant*](#2-freeclaimant)
 
 ---
 
@@ -301,7 +301,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 
 * **Former name:** Formerly **Sovereign Shillizen**, a name that aimed at the shill and missed the wider species: the shillizen is one costume the critizen wears, and not the most common one.
 * **Example:** *"Pulled over on plates he had printed himself, the **critizen** explained that he was travelling rather than driving, and that the officer was a corporation."*
-* **Easily confused with:** *Freetard* - The critizen has a theory about why the rule is void; the freetard has a feeling that it should be.
+* **Easily confused with:** *Freeclaimant* - The critizen has a theory about why the rule is void; the freeclaimant has a feeling that it should be.
 * **Commits:** [*Equivocation*](#152-equivocation), [*Argument from ignorance*](#57-argument-from-ignorance), [*I'm entitled to my opinion*](#28-im-entitled-to-my-opinion), [*Just-world hypothesis*](#165-just-world-hypothesis)
 * **Related Terms:** [*LARPtarian*](#3-larptarian), [*Crookmaxxing*](#74-crookmaxxing), [*Playtriot*](#1-playtriot)
 
@@ -319,7 +319,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of voting against the service you use: the library closed by the ballot, the clinic defunded by the same hand that needed it.
 2. It works because a vote is private and a closure is public, and the distance between them is where the explanation usually stops.
 
-* **Example:** *"Cheerfully voting to defund his own town's hospital and public schools just to spite people in another zip code makes him a textbook **sabotriot**."*
+* **Example:** *"Voting to close the branch you use, because the people who would also lose it are the ones you cannot stand: the **sabotriot** calls that a principle and pays for it in somebody else's currency."*
 * **Easily confused with:** *Playtriot* - A playtriot performs the loyalty; a sabotriot votes it into your hospital's closure.
 * **Commits:** [*Slippery slope*](#22-slippery-slope), [*Sunk cost fallacy*](#27-sunk-cost-fallacy), [*Appeal to force*](#68-appeal-to-force)
 * **Related Terms:** [*Martyrholic*](#105-martyrholic), [*Bootcurious*](#73-bootcurious)
@@ -378,7 +378,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 2. A mode of civic life in which the spectacle of patriotism substitutes entirely for its obligations, so that cheering loudest counts as service and noticing anything else counts as betrayal.
 
 * **Example:** *"Eighty-dollar hoodies, four-hundred-dollar seats, and a two-hour set about how the country is under attack - that isn't a movement, that's **patriotainment** at arena scale."*
-* **Easily confused with:** *Ragesturbationist* - The ragesturbationist sells the anger; the patriotainer sells the merchandise that goes with it.
+* **Easily confused with:** *Angrineer* - The angrineer sells the anger; the patriotainer sells the merchandise that goes with it.
 * **Uses:** [*Citizens United*](#21-citizens-united)
 * **Houses:**
   * *Species you'll meet here:* [*Patriotainer*](#9-patriotainer), [*Playtriot*](#1-playtriot), [*Mythstorian*](#72-mythstorian)
@@ -982,7 +982,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"Four hundred comments under a budget story, and not one of them about the budget: the **comment section** had three about the mayor's brother, two hundred about each other, and a bot selling a supplement."*
 * **Easily confused with:** *Cable panel* - The panel is paced and produced; the comment section is feral and asynchronous. Both are venues for the verdict.
 * **Houses:**
-  * *Species you'll meet here:* [*Freetard*](#2-freetard), [*Illogician*](#30-illogician), [*Sophistroll*](#29-sophistroll)
+  * *Species you'll meet here:* [*Freeclaimant*](#2-freeclaimant), [*Illogician*](#30-illogician), [*Sophistroll*](#29-sophistroll)
   * *Moves you'll see here:* [*Vaguebooking*](#41-vaguebooking), [*Receiptbomb*](#42-receiptbomb), [*Motte hop*](#47-motte-hop)
   * *Fallacies at home here:* [*Ad hominem*](#51-ad-hominem), [*Tu quoque*](#153-tu-quoque), [*Whataboutism*](#154-whataboutism), [*Sealioning*](#63-sealioning), [*Nut-picking*](#62-nut-picking), [*Appeal to the stone*](#161-appeal-to-the-stone), [*Kafka trap*](#64-kafka-trap), [*Appeal to motive*](#136-appeal-to-motive), [*Bulverism*](#65-bulverism), [*I'm entitled to my opinion*](#28-im-entitled-to-my-opinion), [*No true Scotsman*](#23-no-true-scotsman), [*Tone policing*](#58-tone-policing), [*Two wrongs make a right*](#96-two-wrongs-make-a-right)
 * **Related Terms:** [*Patriotainment*](#8-patriotainment), [*Group chat*](#110-group-chat), [*The ombudsman*](#185-the-ombudsman)
@@ -1060,7 +1060,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"The contract story was finally landing, and then a **dead cat** hit the table at eight in the morning - by noon nobody could remember what the contract said."*
 * **Easily confused with:** *Slopagandist* - The slopagandist drowns the zone in volume; the dead cat changes the subject with one loud object.
 * **Commits:** [*Appeal to emotion*](#131-appeal-to-emotion)
-* **Related Terms:** [*Trial balloon*](#44-trial-balloon), [*The Feed*](#114-the-feed), [*Ragesturbationist*](#104-ragesturbationist)
+* **Related Terms:** [*Trial balloon*](#44-trial-balloon), [*The Feed*](#114-the-feed), [*Angrineer*](#104-angrineer)
 * **Source:** [Wikipedia · Dead cat strategy](https://en.wikipedia.org/wiki/Dead_cat_strategy)
 
 ---
@@ -1593,7 +1593,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of holding a principle against opponents and releasing it for allies, with the release performed in public and never mentioned again.
 2. It works because most principles are asserted rather than written down, so the exemption never has to be argued - only survived. The tell is not the reversal but the speed.
 
-* **Example:** *"After spending years screaming about 'law and order' and 'treason,' the **hypocontortionist** instantly folded himself into a pretzel to insist that Trump's latest authoritarian threat was 'obviously just a joke.'"*
+* **Example:** *"Years of demanding the strictest reading of the rules, then one afternoon of calling the plainest violation 'obviously a joke' - the **hypocontortionist** keeps two standards in the same drawer and hopes nobody opens it."*
 * **Easily confused with:** *Martyrholic* - The hypocontortionist bends the principle; the martyrholic weeps about being judged for it.
 * **Commits:** [*Special pleading*](#98-special-pleading), [*Two wrongs make a right*](#96-two-wrongs-make-a-right), [*Tu quoque*](#153-tu-quoque), [*No true Scotsman*](#23-no-true-scotsman), [*Creeping normality*](#163-creeping-normality)
 * **Related Terms:** [*Bootcurious*](#73-bootcurious), [*Crookmaxxing*](#74-crookmaxxing), [*Capitulectual*](#75-capitulectual)
@@ -1651,7 +1651,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"Using a public office to sell sketchy crypto tokens while screaming that your opponents are running a criminal syndicate is peak **crookmaxxing**."*
 * **Easily confused with:** *Critizen* - The critizen believes the law does not apply; the crookmaxxer knows it does and prices it in.
 * **Commits:** [*Two wrongs make a right*](#96-two-wrongs-make-a-right), [*Whataboutism*](#154-whataboutism)
-* **Related Terms:** [*Hypocontortionist*](#71-hypocontortionist), [*Ragesturbationist*](#104-ragesturbationist)
+* **Related Terms:** [*Hypocontortionist*](#71-hypocontortionist), [*Angrineer*](#104-angrineer)
 
 ---
 
@@ -2187,11 +2187,11 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of explaining a complex failure by the presence of a small group: the budget, the waiting list, or the roster attributed to the newest arrivals.
 2. It works because a scapegoat supplies a cause where the real one is diffuse - and a denominator is the one thing a panic never volunteers.
 
-* **Example:** *"Instead of looking at actual administrative data, the **xenophobricator** blamed a tiny immigrant community for draining an entire multi-billion-dollar federal assistance program."*
+* **Example:** *"A shortfall nobody can explain and a small group close at hand: the **xenophobricator** produces a cause from the nearest difference and never produces the number."*
 * **Easily confused with:** *Dramagogue* - The xenophobricator needs a specific outsider; the dramagogue only needs a crowd.
 * **Easily confused with:** *Ismatic* - The xenophobricator names a suspect; the ismatic names a slogan. One blames a group for the outcome, the other blames the outcome with a group's word.
 * **Commits:** [*Hasty generalization*](#148-hasty-generalization), [*Association fallacy*](#135-association-fallacy), [*Appeal to motive*](#136-appeal-to-motive), [*Post hoc ergo propter hoc*](#97-post-hoc-ergo-propter-hoc), [*Base rate fallacy*](#67-base-rate-fallacy)
-* **Related Terms:** [*Ragesturbationist*](#104-ragesturbationist), [*The statistician*](#189-the-statistician)
+* **Related Terms:** [*Angrineer*](#104-angrineer), [*The statistician*](#189-the-statistician)
 
 ---
 
@@ -2207,8 +2207,8 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of converting a real worry into an apocalypse: the threat escalated until it explains everything, and the remedy escalated with it.
 2. It works because fear is the cheapest way to hold attention, and an emergency is the fastest route to powers that would otherwise need an argument.
 
-* **Example:** *"Turning a routine zoning permit for a minority house of worship into an apocalyptic cable-news segment is peak **dramagogue** behaviour."*
-* **Easily confused with:** *Ragesturbationist* - The dramagogue sells the apocalypse; the ragesturbationist sells the anger you feel waiting for it.
+* **Example:** *"A routine permit, a changed bus route, a new sign on the corner: the **dramagogue** takes the smallest administrative fact in the room and returns it as the end of a civilisation."*
+* **Easily confused with:** *Angrineer* - The dramagogue sells the apocalypse; the angrineer sells the anger you feel waiting for it.
 * **Performs:** [*WMD mongering*](#125-wmd-mongering)
 * **Uses:** [*Forever war*](#130-forever-war)
 * **Commits:** [*Appeal to fear*](#132-appeal-to-fear), [*Appeal to consequences*](#140-appeal-to-consequences), [*Appeal to motive*](#136-appeal-to-motive), [*Slippery slope*](#22-slippery-slope)
@@ -2216,9 +2216,9 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 
 ---
 
-### 104. Ragesturbationist
-*(noun)* `/ˌreɪdʒ.stərˈbeɪ.ʃən.ɪst/` - *species*  
-*Blend of "rage" + "masturbation" + "-ist"*
+### 104. Angrineer
+*(noun)* `/ˌæŋ.ɡrɪˈnɪər/` - *species*  
+*Blend of "anger" + "engineer" - one who builds anger on a schedule and invoices the attention*
 
 **Occasion:** A segment that has to hold an audience across a commercial break.  
 **Call:** "Are you angry yet?"  
@@ -2228,8 +2228,8 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of producing anger as a product: the segment timed to the break, the grievance renewed on schedule, the remedy never named.
 2. It works because outrage travels further than explanation and needs no conclusion - so the one thing it must never supply is the thing that would end it.
 
-* **Example:** *"He has zero intention of fixing the issue he screams about every night; he's a full-time **ragesturbationist** getting off on ad revenue and engagement while his followers burn down their own communities."*
-* **Easily confused with:** *Dramagogue* - The dramagogue wants your fear; the ragesturbationist wants your feed.
+* **Example:** *"A segment built to end at the break, a grievance renewed on schedule, a remedy that never arrives: the **angrineer** manufactures the anger and invoices the attention."*
+* **Easily confused with:** *Dramagogue* - The dramagogue wants your fear; the angrineer wants your feed.
 * **Commits:** [*Appeal to fear*](#132-appeal-to-fear), [*Appeal to emotion*](#131-appeal-to-emotion)
 * **Related Terms:** [*Crookmaxxing*](#74-crookmaxxing), [*Slopagandist*](#108-slopagandist)
 
@@ -2247,7 +2247,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of meeting a criticism with a wound: the accurate point answered by the size of the speaker's suffering.
 2. It works because suffering cannot be measured in public, so the argument is moved to ground where no evidence can be produced - and the criticism is left unanswered while it is being deplored.
 
-* **Example:** *"Living comfortably in a safe suburb while claiming that public libraries, immigrants, and trans kids are personally oppressing him is peak **martyrholic** behaviour."*
+* **Example:** *"Comfortable, unharmed, and entirely certain the library, the school board, and the weather report are all aimed at him personally - the **martyrholic** needs a wound the way other people need a reason."*
 * **Easily confused with:** *Plutomartyr* - Both suffer in public; the martyrholic has no jet.
 * **Commits:** [*Anecdotal evidence*](#151-anecdotal-evidence), [*Appeal to emotion*](#131-appeal-to-emotion), [*Appeal to pity*](#137-appeal-to-pity), [*Kafka trap*](#64-kafka-trap)
 * **Related Terms:** [*Dramagogue*](#103-dramagogue), [*Cross-examination*](#191-cross-examination)
@@ -2269,7 +2269,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"Bragging that he 'escaped the matrix' while parroting word-for-word talking points from a supplement-selling YouTube algorithm makes him a textbook **algodemic**."*
 * **Easily confused with:** *Bleatkeeper* - The bleatkeeper trusts nothing; the algodemic trusts one chart he cannot read.
 * **Commits:** [*Cherry picking*](#149-cherry-picking), [*Survivorship bias*](#134-survivorship-bias), [*Ad nauseam*](#138-ad-nauseam), [*Appeal to novelty*](#139-appeal-to-novelty), [*Base rate fallacy*](#67-base-rate-fallacy), [*McNamara fallacy*](#70-mcnamara-fallacy), [*Normalcy bias*](#164-normalcy-bias)
-* **Related Terms:** [*Trust-Me-Brofessor*](#32-trust-me-brofessor), [*Ragesturbationist*](#104-ragesturbationist)
+* **Related Terms:** [*Trust-Me-Brofessor*](#32-trust-me-brofessor), [*Angrineer*](#104-angrineer)
 
 ---
 
@@ -2308,7 +2308,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Easily confused with:** *Algodemic* - The algodemic believes the nonsense; the slopagandist bills for it.
 * **Uses:** [*Lobbyism*](#126-lobbyism), [*Climate hoax*](#129-climate-hoax)
 * **Commits:** [*Proof by assertion*](#26-proof-by-assertion), [*Moving the goalposts*](#133-moving-the-goalposts), [*Ad nauseam*](#138-ad-nauseam), [*Thought-terminating cliché*](#157-thought-terminating-cliche), [*Gish gallop*](#160-gish-gallop), [*McNamara fallacy*](#70-mcnamara-fallacy), [*Shifting baseline*](#162-shifting-baseline)
-* **Related Terms:** [*Ragesturbationist*](#104-ragesturbationist), [*Perp walk*](#122-perp-walk)
+* **Related Terms:** [*Angrineer*](#104-angrineer), [*Perp walk*](#122-perp-walk)
 
 ---
 
@@ -2428,7 +2428,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"He opened the app to check the weather, and the **feed** gave him a war, a grievance, and a supplement in ninety seconds."*
 * **Easily confused with:** *Comment section* - The comment section is under a thing somebody made; the feed is the thing, and nobody made it.
 * **Houses:**
-  * *Species you'll meet here:* [*Algodemic*](#106-algodemic), [*Ragesturbationist*](#104-ragesturbationist), [*Slopagandist*](#108-slopagandist)
+  * *Species you'll meet here:* [*Algodemic*](#106-algodemic), [*Angrineer*](#104-angrineer), [*Slopagandist*](#108-slopagandist)
   * *Moves you'll see here:* [*Dead cat*](#43-dead-cat), [*Push poll*](#116-push-poll), [*Astroturfing*](#46-astroturfing)
   * *Fallacies at home here:* [*Appeal to emotion*](#131-appeal-to-emotion), [*Base rate fallacy*](#67-base-rate-fallacy), [*Appeal to novelty*](#139-appeal-to-novelty), [*Creeping normality*](#163-creeping-normality), [*Normalcy bias*](#164-normalcy-bias), [*Post hoc ergo propter hoc*](#97-post-hoc-ergo-propter-hoc)
 * **Related Terms:** [*Group chat*](#110-group-chat), [*Algodemic*](#106-algodemic)
@@ -2540,9 +2540,9 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"Twelve thousand in the **rally**, a chant that had been running since the primaries, and a news cycle about the crowd size rather than the speech."*
 * **Easily confused with:** *Patriotainment* - Patriotainment sells the seat; the rally gives it away and sells the shirt.
 * **Houses:**
-  * *Species you'll meet here:* [*Playtriot*](#1-playtriot), [*Ragesturbationist*](#104-ragesturbationist), [*Provocrop*](#142-provocrop), [*Dramagogue*](#103-dramagogue), [*LARPtarian*](#3-larptarian), [*Xenophobricator*](#102-xenophobricator)
+  * *Species you'll meet here:* [*Playtriot*](#1-playtriot), [*Angrineer*](#104-angrineer), [*Provocrop*](#142-provocrop), [*Dramagogue*](#103-dramagogue), [*LARPtarian*](#3-larptarian), [*Xenophobricator*](#102-xenophobricator)
   * *Fallacies at home here:* [*Appeal to force*](#68-appeal-to-force), [*Appeal to consequences*](#140-appeal-to-consequences), [*Appeal to nature*](#25-appeal-to-nature), [*Argumentum ad populum*](#156-argumentum-ad-populum), [*False dilemma*](#54-false-dilemma), [*Slippery slope*](#22-slippery-slope)
-* **Related Terms:** [*Playtriot*](#1-playtriot), [*Pseudo-event*](#121-pseudo-event), [*Ragesturbationist*](#104-ragesturbationist)
+* **Related Terms:** [*Playtriot*](#1-playtriot), [*Pseudo-event*](#121-pseudo-event), [*Angrineer*](#104-angrineer)
 * **Source:** [Wikipedia · Political rally](https://en.wikipedia.org/wiki/Political_rally)
 
 ---
@@ -2979,7 +2979,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of carrying a provocation as merchandise: the slogan on the chest, the flag on the truck, the insult on the bumper - worn for the charge it carries rather than for anything it commits the wearer to.
 2. It works because a shirt is a claim with no obligation attached. The take arrives ready-made, the reaction is immediate, nothing is asked of the wearer, and the rent for all of it is paid in what the room now finds normal.
 
-* **Example:** *"Tucked into dad jeans at the hardware store, the **provocrop** was wearing this morning's headline and had not read past it."*
+* **Example:** *"The slogan is on the shirt before the story is on the page: the **provocrop** carries this morning's headline as merchandise and has not read past it."*
 * **Easily confused with:** *Slopagandist* - The slopagandist makes the take; the provocrop buys it by the shirt.
 * **Commits:** [*Appeal to ridicule*](#155-appeal-to-ridicule), [*Thought-terminating cliché*](#157-thought-terminating-cliche), [*Argumentum ad populum*](#156-argumentum-ad-populum), [*Creeping normality*](#163-creeping-normality)
 * **Related Terms:** [*Passoffist*](#141-passoffist), [*Playtriot*](#1-playtriot)
@@ -3912,7 +3912,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 
 * **Example:** *"The form had been rewritten by the **translator**, and the number of people who missed the deadline because they could not tell it was a deadline fell by half."*
 * **Easily confused with:** *The librarian* - The librarian finds the source; the translator makes it usable by somebody who did not write it.
-* **Counters:** [*Trust-Me-Brofessor*](#32-trust-me-brofessor), [*Freetard*](#2-freetard)
+* **Counters:** [*Trust-Me-Brofessor*](#32-trust-me-brofessor), [*Freeclaimant*](#2-freeclaimant)
 * **Practises:** [*The written reason*](#180-the-written-reason)
 * **Related Terms:** [*Trust-Me-Brofessor*](#32-trust-me-brofessor), [*The written reason*](#180-the-written-reason)
 * **Source:** [Wikipedia · Translation](https://en.wikipedia.org/wiki/Translation)
@@ -4085,7 +4085,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 * **Example:** *"The **notice and comment** docket drew nine thousand comments, four of them from people who had read the appendix, and the final rule moved the threshold they had questioned."*
 * **Easily confused with:** *School board meeting* - The meeting takes comment in a room; notice and comment takes it in a docket that outlives the room.
 * **Counters:**
-  * *Species:* [*Ragesturbationist*](#104-ragesturbationist), [*Passoffist*](#141-passoffist), [*Provocrop*](#142-provocrop)
+  * *Species:* [*Angrineer*](#104-angrineer), [*Passoffist*](#141-passoffist), [*Provocrop*](#142-provocrop)
   * *Moves:* [*Soft launch*](#144-soft-launch)
   * *Abilities:* [*Signaway*](#82-signaway)
   * *Habitats:* [*School board meeting*](#79-school-board-meeting)
@@ -4163,6 +4163,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 - [Ad nauseam](#138-ad-nauseam)
 - [Algodemic](#106-algodemic)
 - [Anecdotal evidence](#151-anecdotal-evidence)
+- [Angrineer](#104-angrineer)
 - [Appeal to authority](#53-appeal-to-authority)
 - [Appeal to consequences](#140-appeal-to-consequences)
 - [Appeal to emotion](#131-appeal-to-emotion)
@@ -4224,7 +4225,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 - [Flood the zone](#49-flood-the-zone)
 - [Forever war](#130-forever-war)
 - [Frankincense](#120-frankincense)
-- [Freetard](#2-freetard)
+- [Freeclaimant](#2-freeclaimant)
 - [Friday news dump](#45-friday-news-dump)
 - [Gallopologist](#36-gallopologist)
 - [Gerrythm](#11-gerrythm)
@@ -4286,7 +4287,6 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 - [Pseudo-event](#121-pseudo-event)
 - [Push poll](#116-push-poll)
 - [Qualified immunity](#87-qualified-immunity)
-- [Ragesturbationist](#104-ragesturbationist)
 - [Rally](#119-rally)
 - [Random draw](#182-random-draw)
 - [Receiptbomb](#42-receiptbomb)
