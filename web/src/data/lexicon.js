@@ -778,7 +778,7 @@ export const entries = [
     "notes": [
       {
         "label": "Etymology & Usage Note",
-        "text": "Derived from the traditional verb *retard* (as in *fire-retardant*), signifying an understanding of freedom actively slowed or stunted by external agendas. Because the suffix *-tard* is commonly used online as an ableist slur, readers unfamiliar with this specific root framing may still interpret the word as derogatory without context."
+        "text": "Coined from *free* and *claimant*. A claimant asserts a right, and the assertion is where the argument stops: the text that would turn the claim into a right is left for somebody else to produce. The word is built to sound like a legal category, because the entry is about a legal-sounding claim with nothing behind it."
       }
     ],
     "example": "\"A rule that applies to everyone, met with a right nobody can quote: the **freeclaimant** asserts the freedom as a mood and leaves the text for somebody else to find.\"",
