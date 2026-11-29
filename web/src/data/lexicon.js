@@ -631,7 +631,7 @@ export const entries = [
       "It works because symbols are cheap and legible while obligations are slow and unphotogenic, so the display can carry a loyalty the conduct would otherwise have to earn."
     ],
     "notes": [],
-    "example": "\"He wrapped himself in the flag at every rally, yet his refusal to respect basic civic responsibilities showed he was more of a **playtriot** than a true patriot.\"",
+    "example": "\"The flag at every rally, the anthem at every game, the ballot skipped at every election: the **playtriot** keeps the ceremony and subcontracts the duty.\"",
     "cite": null,
     "summary": "The pattern of substituting the symbols of citizenship for its obligations: the flag worn, the anthem invoked, the ballot skipped, the jury excused.",
     "og": "/og/species/playtriot.png?v=38b340bb",
@@ -902,7 +902,7 @@ export const entries = [
       "It works because the costume is legible and the dependency is invisible, and nobody audits the third day of a fantasy."
     ],
     "notes": [],
-    "example": "\"Posting about 'living off the grid' from a climate-controlled suburb with municipal water and paved roads is peak **LARPtarian** behaviour.\"",
+    "example": "\"'Living off the grid', posted from a climate-controlled suburb with municipal water and a paved road: the **LARPtarian** performs the independence and keeps every utility.\"",
     "cite": null,
     "summary": "The pattern of performing self-reliance while living on the thing being denounced: the rebel with the mortgage, the survivalist with the subscription.",
     "og": "/og/species/larptarian.png?v=ee65ad54",
@@ -1459,7 +1459,7 @@ export const entries = [
       "It works because a side is cheap to declare and expensive to defend - so while the argument stays at whose side you are on, nobody has to say whether their side is right, or what it would do."
     ],
     "notes": [],
-    "example": "\"Ask him what the bill changes and he asks whose side you are on - a **shibbolether** to the last, keeping the conversation at the password and never at the policy.\"",
+    "example": "\"Ask what the bill changes, and the answer is a question about whose side you are on: the **shibbolether** keeps the conversation at the password and never at the policy.\"",
     "cite": null,
     "summary": "The pattern of replacing the question with the allegiance: every disagreement becomes a choice of sides, and having a side is offered as the whole...",
     "og": "/og/species/shibbolether.png?v=9a9c528f",
@@ -1751,7 +1751,7 @@ export const entries = [
       "It works because the segment is paid for by attention, and a conclusion is more bookable than a question - so being right becomes a liability no sponsor will underwrite."
     ],
     "notes": [],
-    "example": "\"He spent one segment mourning the republic and the next selling the supplement that would save it - a **patriotainer** to the last ad break.\"",
+    "example": "\"One segment mourning the republic, the next selling the supplement that will save it: the **patriotainer** converts the national emergency into a product with a checkout page.\"",
     "cite": null,
     "summary": "The pattern of converting national identity into inventory: the flag as a prop, the outrage as a slot, the certainty as a requirement of the format.",
     "og": "/og/species/patriotainer.png?v=87f21d10",
@@ -4115,7 +4115,7 @@ export const entries = [
       "It works because a bad argument costs nothing to make and something to answer, so the exchange is won by whoever is willing to spend less."
     ],
     "notes": [],
-    "example": "\"You can't have a productive discussion with a **sophistroll**; the second you disprove his point, he'll pivot to three different straw men and an ad hominem attack.\"",
+    "example": "\"Answer the claim and the reply is a straw man; ask for the evidence and the reply is another question: the **sophistroll** argues to exhaust the exchange rather than settle it.\"",
     "cite": null,
     "summary": "The pattern of arguing to exhaust rather than to settle: a fallacy deployed, a subject changed, a request for evidence answered with another request.",
     "og": "/og/species/sophistroll.png?v=97694d18",
@@ -4300,7 +4300,7 @@ export const entries = [
       "It works because form is easier to imitate than substance, and an audience that recognises the shape of an argument will often accept it without checking the joints."
     ],
     "notes": [],
-    "example": "\"He spent twenty minutes smugly lecturing the thread about 'facts and logic' while committing four textbook fallacies per paragraph - a true **illogician** at work.\"",
+    "example": "\"Twenty minutes of 'facts and logic', and four fallacies a paragraph: the **illogician** has the vocabulary of method and none of the method.\"",
     "cite": null,
     "summary": "The pattern of reasoning that sounds like method: the vocabulary of logic, the cadence of proof, and a premise that does not survive a second...",
     "og": "/og/species/illogician.png?v=500d2d19",
@@ -4704,7 +4704,7 @@ export const entries = [
       "It works because a source can be flawed and the claim still true, so the move wins whenever nobody separates the two - which is the whole of its business."
     ],
     "notes": [],
-    "example": "\"Don't bother asking him for actual peer-reviewed studies; he's a seasoned **biasographer** with a bookmark folder full of unhinged op-eds and cropped charts ready to deploy.\"",
+    "example": "\"Ask for the peer-reviewed study and get the source's funding history, a cropped chart and an op-ed: the **biasographer** answers a finding with the source's history and hopes the finding goes unread.\"",
     "cite": null,
     "summary": "The pattern of answering a finding with a bibliography: the source's history produced instead of the claim's evidence.",
     "og": "/og/species/biasographer.png?v=13b22008",
@@ -4857,7 +4857,7 @@ export const entries = [
       "It works because a phrase is faster than a document and travels without its context, so repeating it costs nothing and answering it costs a reading."
     ],
     "notes": [],
-    "example": "\"Even after being shown primary court records and decades of peer-reviewed data, the **bleatkeeper** dismissed it all as 'fake news' and patronizingly told the researcher to 'wake up and learn how the world actually works.'\"",
+    "example": "\"Primary court records on one side, 'fake news' on the other, and then the instruction to 'wake up and learn how the world actually works': the **bleatkeeper** answers a document with a phrase, and repeats the phrase as though it were the document.\"",
     "cite": null,
     "summary": "The pattern of answering a document with a phrase: the correction repeated as though it were the error, the evidence met with a slogan about evidence.",
     "og": "/og/species/bleatkeeper.png?v=b4a3522f",
@@ -5265,7 +5265,7 @@ export const entries = [
       "It works because civility is a real value and a cheap objection, so it can be raised against any complaint at no cost to the person raising it."
     ],
     "notes": [],
-    "example": "\"The panel spent four minutes on the policy and twenty on whether the audience's booing was 'divisive' - a textbook **decorumancer** performance.\"",
+    "example": "\"Four minutes on the policy, twenty on whether the booing was 'divisive': the **decorumancer** corrects the tone of the objection and leaves the objection unanswered.\"",
     "cite": null,
     "summary": "The pattern of answering anger with procedure: the tone corrected, the substance deferred, the volume treated as the offence.",
     "og": "/og/species/decorumancer.png?v=5db43721",
@@ -9908,7 +9908,7 @@ export const entries = [
       "It works because nostalgia is unfalsifiable by default - nobody was there - until somebody produces the year, the statute, and the source."
     ],
     "notes": [],
-    "example": "\"Trying to ban primary historical documents while claiming the past was a peaceful utopia without systemic injustice is pure **mythstorian** revisionism.\"",
+    "example": "\"Ban the primary documents, and describe the past as a peaceful utopia without systemic injustice: the **mythstorian** moves the argument to a golden age that cannot be checked.\"",
     "cite": null,
     "summary": "The pattern of moving an argument out of the present and into a golden age: the policy defended by a past that did not happen.",
     "og": "/og/species/mythstorian.png?v=58ebe3fa",
@@ -14038,7 +14038,7 @@ export const entries = [
       "It works because recommendation systems are optimised for the next click rather than the last fact, so a curiosity can be walked - one suggestion at a time - into a cosmology."
     ],
     "notes": [],
-    "example": "\"Bragging that he 'escaped the matrix' while parroting word-for-word talking points from a supplement-selling YouTube algorithm makes him a textbook **algodemic**.\"",
+    "example": "\"'I escaped the matrix', delivered word for word from a supplement-selling YouTube algorithm: the **algodemic** assembles a worldview from what the feed supplied and calls the assembly independent thought.\"",
     "cite": null,
     "summary": "The pattern of assembling a worldview from what the feed supplied: unrelated dots connected, context stripped, the conclusion arriving first.",
     "og": "/og/species/algodemic.png?v=bc64a761",
@@ -14199,7 +14199,7 @@ export const entries = [
       "It works because the powerful are rarely inconvenienced, so any inconvenience reads as extraordinary - and a grievance is the cheapest available evidence of virtue."
     ],
     "notes": [],
-    "example": "\"A man with three private jets and a media company told the audience he was the most silenced person in the country - textbook **plutomartyr**.\"",
+    "example": "\"A subpoena, an audit, a declined invitation, each one described to the audience as a campaign against the speaker: the **plutomartyr** converts being asked a question into being persecuted.\"",
     "cite": null,
     "summary": "The pattern of converting accountability into persecution: the subpoena, the audit, or the declined invitation described as a campaign against...",
     "og": "/og/species/plutomartyr.png?v=91891754",
@@ -14360,7 +14360,7 @@ export const entries = [
       "It works because volume beats verification on a time budget - a fact-checker answers one item while the pipeline ships twenty - so the race is lost before it is run."
     ],
     "notes": [],
-    "example": "\"Twelve accounts, one prompt, four hundred posts a day - the **slopagandist** doesn't believe the story, he just ships it.\"",
+    "example": "\"Twelve accounts, one prompt, four hundred posts before lunch: the **slopagandist** ships what nobody has read, at a speed that makes reading it somebody else's problem.\"",
     "cite": null,
     "summary": "The pattern of publishing at the speed of the feed: the claim generated, the byline optional, the correction never written because nobody was...",
     "og": "/og/species/slopagandist.png?v=0f377e22",
@@ -18893,7 +18893,7 @@ export const entries = [
       "It works because a shirt is a claim with no obligation attached. The take arrives ready-made, the reaction is immediate, nothing is asked of the wearer, and the rent for all of it is paid in what the room now finds normal."
     ],
     "notes": [],
-    "example": "\"The slogan is on the shirt before the story is on the page: the **provocrop** carries this morning's headline as merchandise and has not read past it.\"",
+    "example": "\"The slogan is on the shirt before the story is on the page: the **provocrop** carries this morning's headline as merchandise and lets the shirt make the argument.\"",
     "cite": null,
     "summary": "The pattern of carrying a provocation as merchandise: the slogan on the chest, the flag on the truck, the insult on the bumper - worn...",
     "og": "/og/species/provocrop.png?v=de1e0c73",
