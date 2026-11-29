@@ -785,7 +785,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of arguing to exhaust rather than to settle: a fallacy deployed, a subject changed, a request for evidence answered with another request.
 2. It works because a bad argument costs nothing to make and something to answer, so the exchange is won by whoever is willing to spend less.
 
-* **Example:** *"You can't have a productive discussion with a **sophistroll**; the second you disprove his point, he'll pivot to three different straw men and an ad hominem attack."*
+* **Example:** *"Answer the claim and the reply is a straw man; ask for the evidence and the reply is another question: the **sophistroll** argues to exhaust the exchange rather than settle it."*
 * **Easily confused with:** *Illogician* - The sophistroll knows the fallacy is a fallacy; the illogician believes it.
 * **Performs:** [*Good cop, bad cop*](#50-good-cop-bad-cop)
 * **Commits:** [*Straw man*](#52-straw-man), [*Motte-and-bailey fallacy*](#59-motte-and-bailey-fallacy), [*Ad hominem*](#51-ad-hominem), [*Tu quoque*](#153-tu-quoque), [*Whataboutism*](#154-whataboutism), [*Poisoning the well*](#61-poisoning-the-well), [*Sealioning*](#63-sealioning), [*The fallacy fallacy*](#69-the-fallacy-fallacy), [*Creeping normality*](#163-creeping-normality)
@@ -881,7 +881,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of answering a document with a phrase: the correction repeated as though it were the error, the evidence met with a slogan about evidence.
 2. It works because a phrase is faster than a document and travels without its context, so repeating it costs nothing and answering it costs a reading.
 
-* **Example:** *"Even after being shown primary court records and decades of peer-reviewed data, the **bleatkeeper** dismissed it all as 'fake news' and patronizingly told the researcher to 'wake up and learn how the world actually works.'"*
+* **Example:** *"Primary court records on one side, 'fake news' on the other, and then the instruction to 'wake up and learn how the world actually works': the **bleatkeeper** answers a document with a phrase, and repeats the phrase as though it were the document."*
 * **Easily confused with:** *Algodemic* - The bleatkeeper rejects the report; the algodemic rejects the method behind it, at greater length.
 * **Commits:** [*Appeal to authority*](#53-appeal-to-authority), [*Argumentum ad populum*](#156-argumentum-ad-populum), [*Circular reasoning*](#56-circular-reasoning), [*Moving the goalposts*](#133-moving-the-goalposts)
 * **Related Terms:** [*Biasographer*](#33-biasographer), [*Trust-Me-Brofessor*](#32-trust-me-brofessor)
@@ -2304,7 +2304,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of publishing at the speed of the feed: the claim generated, the byline optional, the correction never written because nobody was accountable for the piece.
 2. It works because volume beats verification on a time budget - a fact-checker answers one item while the pipeline ships twenty - so the race is lost before it is run.
 
-* **Example:** *"Twelve accounts, one prompt, four hundred posts a day - the **slopagandist** doesn't believe the story, he just ships it."*
+* **Example:** *"Twelve accounts, one prompt, four hundred posts before lunch: the **slopagandist** ships what nobody has read, at a speed that makes reading it somebody else's problem."*
 * **Easily confused with:** *Algodemic* - The algodemic believes the nonsense; the slopagandist bills for it.
 * **Uses:** [*Lobbyism*](#126-lobbyism), [*Climate hoax*](#129-climate-hoax)
 * **Commits:** [*Proof by assertion*](#26-proof-by-assertion), [*Moving the goalposts*](#133-moving-the-goalposts), [*Ad nauseam*](#138-ad-nauseam), [*Thought-terminating cliché*](#157-thought-terminating-cliche), [*Gish gallop*](#160-gish-gallop), [*McNamara fallacy*](#70-mcnamara-fallacy), [*Shifting baseline*](#162-shifting-baseline)
