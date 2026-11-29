@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "bestiary-shapes",
-  "version": "0.3.0",
-  "description": "The Civic Bestiary's own shape pack: every entry page ships its identification block (whose rows follow the entry's kind), its sighting, and its cross-references; the field guide links every entry at the URL its kind dictates; and every listing row offers a way in. Pure file reads over the baked tree - it proves the record grammar survived the round trip from data/ to HTML. Two checks guard the fields a generator would happily render as empty: an entry with no confused_with bakes a compare heading over nothing, and an identification row with no text still counts as a row.",
+  "version": "0.4.0",
+  "description": "The Civic Bestiary's own pack, in two halves. The shape half: every entry page ships its identification block (whose rows follow the entry's kind), its sighting, and its cross-references; the field guide links every entry at the URL its kind dictates; every listing row offers a way in; and the fields a generator would happily render as empty - an empty confused_with under a compare heading, an identification row with no text - are refusals rather than blank space. The voice half: a kind or chapter front door opens with an onboarding paragraph rather than a one-line subtitle, no page uses a slur in the guide's own voice, and a sighting does not put a verdict word in the same sentence as a person. Pure file reads over the baked tree, so a generator regression and an editorial drift both go red here.",
   "entry": "index.mjs"
 }

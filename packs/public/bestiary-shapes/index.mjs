@@ -45,6 +45,63 @@ function walk(ctx, relPrefix = '', out = []) {
 
 const count = (haystack, needle) => haystack.split(needle).length - 1
 
+// --- the editorial invariants ----------------------------------------------
+//
+// The shape checks above prove the record survived the bake. These prove the
+// voice did, which is harder: nothing here is structurally wrong when a
+// sighting ends "makes him a textbook algodemic". It is only wrong in the sense
+// the record states - an entry describes a pattern and asserts nothing about a
+// person - so each rule below is narrow enough to be a ratchet rather than an
+// opinion, and each one is something a reviewer would have had to catch by eye.
+
+// A front door's intro is a paragraph. A kind with no note falls back to its
+// one-line blurb and still renders, so length is the only evidence of the
+// difference between onboarding and a subtitle.
+const MIN_FRONT_DOOR_WORDS = 40
+
+// The phrases that turn a description into a classification. Deliberately
+// short: these are the frames the species corpus actually drifted into.
+const VERDICT_WORD = /\b(textbook|peak|pure|seasoned|full[- ]time|a true)\b/i
+const PERSON_WORD = /\b(he|she|him|her|his|hers|himself|herself)\b/i
+
+// Short by design, and only words the guide cannot use in its own voice
+// whatever the entry is about. The boundary is load-bearing: `retardant` is a
+// fire regulation and does not match `retard`.
+const SLUR = /\b(retard(ed|s)?|spastic|moron(s|ic)?|imbecile|tranny|faggot(s)?|nigger|kike|wetback|chink)\b/i
+
+// Exemptions are reviewed, not inferred: each one is a human decision that the
+// sentence is fine, recorded here so the debt is visible instead of forgotten.
+const SIGHTING_EXEMPT = new Map([
+  // On request: the labels are the evidence the entry is about, and it is the
+  // one sighting still closing on a verdict. Revisit with the label list.
+  ['species/ismatic/index.html', 'left as-is on request'],
+  // A scene, not a verdict: the person is the actor and "a textbook filibuster"
+  // names the act. This is the house voice the check is trying to preserve.
+  ['abilities/filibluster/index.html', 'person is the actor, verdict names the act'],
+])
+
+const plainText = (html) =>
+  html.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim()
+
+// Sentence-level on purpose: a sighting may name a person in one clause and a
+// verdict in another, and that is a scene. The rule is about the same sentence.
+function sightingFindings(ctx, predicate, message, include = () => true) {
+  const findings = []
+  for (const rel of walk(ctx).filter((page) => ENTRY_PAGE.test(page) && include(page))) {
+    if (SIGHTING_EXEMPT.has(rel)) continue
+    const html = ctx.text(rel) || ''
+    const block = html.match(/<blockquote>([\s\S]*?)<\/blockquote>/)
+    if (!block) continue
+    for (const sentence of plainText(block[1]).split(/(?<=[.!?])\s+/)) {
+      if (predicate(sentence)) {
+        findings.push({ page: rel, message: `${message}: "${sentence.trim().slice(0, 90)}"` })
+        break
+      }
+    }
+  }
+  return findings
+}
+
 export default {
   checks: [
     {
@@ -211,6 +268,85 @@ export default {
             if (!row[2].replace(/<[^>]+>/g, '').trim()) {
               findings.push({ page: rel, message: `identification row "${row[1]}" is empty` })
             }
+          }
+        }
+        return findings
+      },
+    },
+    {
+      // A front door opens with a paragraph that says what the page is for.
+      // A kind falls back to its one-line blurb when its note is missing, and
+      // the page still renders - it just stops inviting anyone in. So the
+      // threshold is a paragraph, not a sentence, and it is the same number for
+      // kinds and chapters because they share the slot.
+      id: 'front-doors-onboard',
+      level: 'fail',
+      run(ctx) {
+        const findings = []
+        const doors = [
+          ...KIND_PREFIXES.map((prefix) => `${prefix}/index.html`),
+          ...walk(ctx, 'chapters').filter((rel) => /^chapters\/[^/]+\/index\.html$/.test(rel)),
+        ]
+        for (const rel of doors) {
+          const html = ctx.text(rel)
+          if (html == null) continue // a missing page is another check's finding
+          const intro = html.match(/<p class="sub">([\s\S]*?)<\/p>/)
+          if (!intro) {
+            findings.push({ page: rel, message: 'front door has no intro paragraph (class="sub")' })
+            continue
+          }
+          const words = plainText(intro[1]).split(' ').filter(Boolean).length
+          if (words < MIN_FRONT_DOOR_WORDS) {
+            findings.push({ page: rel, message: `intro is ${words} word(s), expected at least ${MIN_FRONT_DOOR_WORDS}` })
+          }
+        }
+        return findings
+      },
+    },
+    {
+      // The species corpus drifted into closing every sighting on a verdict
+      // about the person - "makes him a textbook algodemic", "he's a seasoned
+      // biasographer" - and the difference from a move or an ability is not
+      // the pronoun, it is that the judgment lands on a character rather than
+      // on an act. A sighting that puts a verdict word in the same sentence as
+      // a person is making a claim about somebody, which is the one claim the
+      // record says entries do not make.
+      id: 'sighting-does-not-classify-a-person',
+      level: 'fail',
+      run(ctx) {
+        return sightingFindings(ctx, (sentence) => VERDICT_WORD.test(sentence) && PERSON_WORD.test(sentence),
+          'sighting classifies a person rather than the pattern')
+      },
+    },
+    {
+      // The softer half of the same invariant, and a warn on purpose: a verdict
+      // frame over an act ("the compromise was dead - a textbook filibuster")
+      // is the house voice in the other kinds, so it cannot be a failure here.
+      // In species it is drift worth seeing, because that is where it started.
+      id: 'sighting-closes-on-the-pattern',
+      level: 'warn',
+      run(ctx) {
+        return sightingFindings(ctx, (sentence) => VERDICT_WORD.test(sentence),
+          'species sighting ends on a verdict frame', (rel) => rel.startsWith('species/'))
+      },
+    },
+    {
+      // A deny-list, deliberately short: the words that cannot be justified in
+      // the guide's own voice at all, whatever the entry is about. This is the
+      // check that would have caught the coinage built on an ableist slur, and
+      // the usage note that explained the slur after the coinage was renamed -
+      // the second one survived a rename because nobody re-read `notes`.
+      // `retardant` does not match: the word boundary is what keeps a fire
+      // regulation out of the findings.
+      id: 'entry-carries-no-slur',
+      level: 'fail',
+      run(ctx) {
+        const findings = []
+        for (const rel of walk(ctx).filter((page) => page !== 'index.html')) {
+          const html = ctx.text(rel) || ''
+          const hit = plainText(html).match(SLUR)
+          if (hit) {
+            findings.push({ page: rel, message: `page carries "${hit[0].toLowerCase()}" - the guide does not use it in its own voice` })
           }
         }
         return findings
