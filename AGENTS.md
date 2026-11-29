@@ -81,6 +81,7 @@ npm run check               # CI gate: all three --check runs, plus pack lint
 npm run audit               # poststruct over web/dist: head/site/links/i18n/a11y/language + our pack
 npm run lint:packs          # packstruct lint over packs/ --deep
 npm run lint:graph          # tresridge over data/entries: every declared edge resolves
+npm run lint:graph:drift    # tresridge graph --against: the declaration still describes the tree
 npm run verify              # check + build + audit + graph + eyes, end to end
 
 npm run eyes                # browserless: every committed baseline is explained by a ledger row
@@ -160,34 +161,32 @@ refusal rather than a convention. Three files carry it:
   edge count is the check that the gate is looking at the tree at all.
 
 The reader reports `idDeclared: false`: no record carries an `id` field, and the filename
-is the id. (Under tresridge 1.1.0 a declared id would also be refused outright -
-`filename-id-mismatch` stripped `.tres` whatever the reader's suffix was. The next release
-fixes that; the tree does not need the second opinion either way.)
+is the id. (Under tresridge 1.1.0 a declared id would have been refused outright, because
+`filename-id-mismatch` stripped `.tres` whatever the reader's suffix was. 1.2.0 fixes that;
+the tree does not need the second opinion either way.)
 
 Add a new kind and the declaration needs a family row; add a reference field and it needs
 edge rows for every family that carries it.
 
 #### The pin, and the bump
 
-`tools/lint-graph.mjs` pins `tresridge@1.1.0` in one constant. An audit is a gate, so it
-must not move under us - but a gate on a version that cannot report is not a gate either,
-so that line moves with a release and nothing else does.
+`tools/lint-graph.mjs` pins `tresridge@1.2.0` in one constant, and `package.json` pins the
+same version in `lint:graph:drift`. An audit is a gate, so it must not move under us - but a
+gate on a version that cannot report is not a gate either, so those lines move with a
+release and nothing else does.
 
-The next release carries eight fixes found by running this gate against this tree. The
-verdict here does not change with them: 8 families, 198 records, 1119 edges, 0 violations,
-checked against the patched build before it was published. The bump is one line and one
-`npm run lint:graph`.
+1.2.0 carries eight fixes found by running this gate against this tree. The verdict did not
+change: 8 families, 198 records, 1119 edges, 0 violations.
 
-Two things become available with it, both verified clean on this tree:
+The bump added a second gate, and both run in `verify` and in CI:
 
-- A drift gate:
-  `node bin/cli.mjs graph data/entries --reader tools/tres-reader.mjs --against data/relations.json`
-  answers `0 added, 0 removed, 0 changed, 1 not inferable` - the `fallacies` family carries
-  no `confused_with` values, so the naming rule cannot see that row, which is not drift.
-  Add it to `verify` in the same commit as the bump.
+- `npm run lint:graph:drift` walks the same tree and compares it against the written
+  declaration. It answers `0 added, 0 removed, 0 changed, 1 not inferable` - the `fallacies`
+  family carries no `confused_with` values, so the naming rule cannot see that row, which is
+  not drift.
 - A large `--json` verdict is no longer cut off at ~146KB on a pipe. Under 1.1.0 a bad
   enough afternoon in the tree broke the gate with a `JSON.parse` error instead of
-  reporting it; `tools/lint-graph.mjs` now says so in words if it ever happens.
+  reporting it; `tools/lint-graph.mjs` still says so in words if it ever happens.
 
 Never let `graph --out` write `data/relations.json`: inference cannot see `related` or
 `to` (they are not `*_id`), so the draft declares no edges and a lint against it is clean
