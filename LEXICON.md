@@ -2285,7 +2285,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of converting accountability into persecution: the subpoena, the audit, or the declined invitation described as a campaign against the speaker.
 2. It works because the powerful are rarely inconvenienced, so any inconvenience reads as extraordinary - and a grievance is the cheapest available evidence of virtue.
 
-* **Example:** *"A man with three private jets and a media company told the audience he was the most silenced person in the country - textbook **plutomartyr**."*
+* **Example:** *"A subpoena, an audit, a declined invitation, each one described to the audience as a campaign against the speaker: the **plutomartyr** converts being asked a question into being persecuted."*
 * **Easily confused with:** *Martyrholic* - The martyrholic is persecuted by a policy; the plutomartyr is persecuted by a tax rate.
 * **Commits:** [*False equivalence*](#150-false-equivalence), [*Appeal to emotion*](#131-appeal-to-emotion), [*Appeal to pity*](#137-appeal-to-pity), [*Appeal to consequences*](#140-appeal-to-consequences), [*Kafka trap*](#64-kafka-trap), [*Nirvana fallacy*](#66-nirvana-fallacy), [*Just-world hypothesis*](#165-just-world-hypothesis)
 * **Related Terms:** [*Bootcurious*](#73-bootcurious), [*Indictbump*](#113-indictbump)

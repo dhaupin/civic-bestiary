@@ -14199,7 +14199,7 @@ export const entries = [
       "It works because the powerful are rarely inconvenienced, so any inconvenience reads as extraordinary - and a grievance is the cheapest available evidence of virtue."
     ],
     "notes": [],
-    "example": "\"A man with three private jets and a media company told the audience he was the most silenced person in the country - textbook **plutomartyr**.\"",
+    "example": "\"A subpoena, an audit, a declined invitation, each one described to the audience as a campaign against the speaker: the **plutomartyr** converts being asked a question into being persecuted.\"",
     "cite": null,
     "summary": "The pattern of converting accountability into persecution: the subpoena, the audit, or the declined invitation described as a campaign against...",
     "og": "/og/species/plutomartyr.png?v=91891754",
