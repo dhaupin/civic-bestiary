@@ -241,7 +241,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of substituting the symbols of citizenship for its obligations: the flag worn, the anthem invoked, the ballot skipped, the jury excused.
 2. It works because symbols are cheap and legible while obligations are slow and unphotogenic, so the display can carry a loyalty the conduct would otherwise have to earn.
 
-* **Example:** *"He wrapped himself in the flag at every rally, yet his refusal to respect basic civic responsibilities showed he was more of a **playtriot** than a true patriot."*
+* **Example:** *"The flag at every rally, the anthem at every game, the ballot skipped at every election: the **playtriot** keeps the ceremony and subcontracts the duty."*
 * **Easily confused with:** *LARPtarian* - Both dress the part; the playtriot buys the flag, the LARPtarian buys the surplus rifle.
 * **Commits:** [*Appeal to emotion*](#131-appeal-to-emotion), [*Appeal to tradition*](#24-appeal-to-tradition), [*Sunk cost fallacy*](#27-sunk-cost-fallacy), [*Argumentum ad populum*](#156-argumentum-ad-populum)
 * **Related Terms:** [*Sabotriot*](#5-sabotriot), [*Frankincense*](#120-frankincense)
@@ -280,7 +280,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of performing self-reliance while living on the thing being denounced: the rebel with the mortgage, the survivalist with the subscription.
 2. It works because the costume is legible and the dependency is invisible, and nobody audits the third day of a fantasy.
 
-* **Example:** *"Posting about 'living off the grid' from a climate-controlled suburb with municipal water and paved roads is peak **LARPtarian** behaviour."*
+* **Example:** *"'Living off the grid', posted from a climate-controlled suburb with municipal water and a paved road: the **LARPtarian** performs the independence and keeps every utility."*
 * **Easily confused with:** *Playtriot* - The LARPtarian can name the rifle's caliber; the playtriot can only name the flag's manufacturer.
 * **Commits:** [*No true Scotsman*](#23-no-true-scotsman), [*Appeal to tradition*](#24-appeal-to-tradition), [*Appeal to the stone*](#161-appeal-to-the-stone), [*Survivorship bias*](#134-survivorship-bias)
 * **Related Terms:** [*Critizen*](#4-critizen), [*Bootcurious*](#73-bootcurious), [*Freeclaimant*](#2-freeclaimant)
@@ -358,7 +358,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of replacing the question with the allegiance: every disagreement becomes a choice of sides, and having a side is offered as the whole answer.
 2. It works because a side is cheap to declare and expensive to defend - so while the argument stays at whose side you are on, nobody has to say whether their side is right, or what it would do.
 
-* **Example:** *"Ask him what the bill changes and he asks whose side you are on - a **shibbolether** to the last, keeping the conversation at the password and never at the policy."*
+* **Example:** *"Ask what the bill changes, and the answer is a question about whose side you are on: the **shibbolether** keeps the conversation at the password and never at the policy."*
 * **Easily confused with:** *Bothsidesing* - The bothsideser refuses to pick a side and calls it fairness; the shibbolether picks one for you and calls it loyalty. Both keep the question off the merits.
 * **Commits:** [*False dilemma*](#54-false-dilemma), [*Loaded question*](#55-loaded-question), [*Bulverism*](#65-bulverism), [*Association fallacy*](#135-association-fallacy)
 * **Related Terms:** [*Ismatic*](#6-ismatic), [*Playtriot*](#1-playtriot)
@@ -400,7 +400,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of converting national identity into inventory: the flag as a prop, the outrage as a slot, the certainty as a requirement of the format.
 2. It works because the segment is paid for by attention, and a conclusion is more bookable than a question - so being right becomes a liability no sponsor will underwrite.
 
-* **Example:** *"He spent one segment mourning the republic and the next selling the supplement that would save it - a **patriotainer** to the last ad break."*
+* **Example:** *"One segment mourning the republic, the next selling the supplement that will save it: the **patriotainer** converts the national emergency into a product with a checkout page."*
 * **Easily confused with:** *Playtriot* - The playtriot performs for free and believes it; the patriotainer performs on contract and invoices for it.
 * **Easily confused with:** *Patriotainment* - The format is the show; the patriotainer is the person the show is built around - and the one who gets replaced when the timeslot moves.
 * **Performs:** [*JAQing Off*](#31-jaqing-off), [*Vague promises*](#20-vague-promises)
@@ -805,7 +805,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of reasoning that sounds like method: the vocabulary of logic, the cadence of proof, and a premise that does not survive a second question.
 2. It works because form is easier to imitate than substance, and an audience that recognises the shape of an argument will often accept it without checking the joints.
 
-* **Example:** *"He spent twenty minutes smugly lecturing the thread about 'facts and logic' while committing four textbook fallacies per paragraph - a true **illogician** at work."*
+* **Example:** *"Twenty minutes of 'facts and logic', and four fallacies a paragraph: the **illogician** has the vocabulary of method and none of the method."*
 * **Easily confused with:** *Trust-Me-Brofessor* - Both skip the evidence; the illogician has a method, the brofessor has a mood.
 * **Commits:** [*Circular reasoning*](#56-circular-reasoning), [*False dilemma*](#54-false-dilemma), [*Appeal to ridicule*](#155-appeal-to-ridicule), [*Appeal to the stone*](#161-appeal-to-the-stone), [*The fallacy fallacy*](#69-the-fallacy-fallacy)
 * **Related Terms:** [*Sophistroll*](#29-sophistroll), [*Bleatkeeper*](#34-bleatkeeper)
@@ -862,7 +862,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of answering a finding with a bibliography: the source's history produced instead of the claim's evidence.
 2. It works because a source can be flawed and the claim still true, so the move wins whenever nobody separates the two - which is the whole of its business.
 
-* **Example:** *"Don't bother asking him for actual peer-reviewed studies; he's a seasoned **biasographer** with a bookmark folder full of unhinged op-eds and cropped charts ready to deploy."*
+* **Example:** *"Ask for the peer-reviewed study and get the source's funding history, a cropped chart and an op-ed: the **biasographer** answers a finding with the source's history and hopes the finding goes unread."*
 * **Easily confused with:** *Trust-Me-Brofessor* - The brofessor has no sources; the biasographer has a bibliography he has not read.
 * **Commits:** [*Cherry picking*](#149-cherry-picking), [*Texas sharpshooter fallacy*](#60-texas-sharpshooter-fallacy), [*Nut-picking*](#62-nut-picking), [*False attribution*](#158-false-attribution), [*Association fallacy*](#135-association-fallacy), [*Bulverism*](#65-bulverism)
 * **Related Terms:** [*Bleatkeeper*](#34-bleatkeeper), [*Mythstorian*](#72-mythstorian)
@@ -939,7 +939,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of answering anger with procedure: the tone corrected, the substance deferred, the volume treated as the offence.
 2. It works because civility is a real value and a cheap objection, so it can be raised against any complaint at no cost to the person raising it.
 
-* **Example:** *"The panel spent four minutes on the policy and twenty on whether the audience's booing was 'divisive' - a textbook **decorumancer** performance."*
+* **Example:** *"Four minutes on the policy, twenty on whether the booing was 'divisive': the **decorumancer** corrects the tone of the objection and leaves the objection unanswered."*
 * **Easily confused with:** *Equivangelist* - The equivangelist calls it balance; the decorumancer calls it procedure.
 * **Commits:** [*Tone policing*](#58-tone-policing), [*Ad hominem*](#51-ad-hominem), [*I'm entitled to my opinion*](#28-im-entitled-to-my-opinion)
 * **Related Terms:** [*Sophistroll*](#29-sophistroll), [*Capitulectual*](#75-capitulectual)
@@ -1612,7 +1612,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of moving an argument out of the present and into a golden age: the policy defended by a past that did not happen.
 2. It works because nostalgia is unfalsifiable by default - nobody was there - until somebody produces the year, the statute, and the source.
 
-* **Example:** *"Trying to ban primary historical documents while claiming the past was a peaceful utopia without systemic injustice is pure **mythstorian** revisionism."*
+* **Example:** *"Ban the primary documents, and describe the past as a peaceful utopia without systemic injustice: the **mythstorian** moves the argument to a golden age that cannot be checked."*
 * **Easily confused with:** *Algodemic* - The mythstorian invents the past; the algodemic invents the study of it.
 * **Commits:** [*Cherry picking*](#149-cherry-picking), [*Post hoc ergo propter hoc*](#97-post-hoc-ergo-propter-hoc), [*False attribution*](#158-false-attribution), [*Appeal to nature*](#25-appeal-to-nature)
 * **Related Terms:** [*Playtriot*](#1-playtriot), [*Biasographer*](#33-biasographer), [*Bleatkeeper*](#34-bleatkeeper)
@@ -2266,7 +2266,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of assembling a worldview from what the feed supplied: unrelated dots connected, context stripped, the conclusion arriving first.
 2. It works because recommendation systems are optimised for the next click rather than the last fact, so a curiosity can be walked - one suggestion at a time - into a cosmology.
 
-* **Example:** *"Bragging that he 'escaped the matrix' while parroting word-for-word talking points from a supplement-selling YouTube algorithm makes him a textbook **algodemic**."*
+* **Example:** *"'I escaped the matrix', delivered word for word from a supplement-selling YouTube algorithm: the **algodemic** assembles a worldview from what the feed supplied and calls the assembly independent thought."*
 * **Easily confused with:** *Bleatkeeper* - The bleatkeeper trusts nothing; the algodemic trusts one chart he cannot read.
 * **Commits:** [*Cherry picking*](#149-cherry-picking), [*Survivorship bias*](#134-survivorship-bias), [*Ad nauseam*](#138-ad-nauseam), [*Appeal to novelty*](#139-appeal-to-novelty), [*Base rate fallacy*](#67-base-rate-fallacy), [*McNamara fallacy*](#70-mcnamara-fallacy), [*Normalcy bias*](#164-normalcy-bias)
 * **Related Terms:** [*Trust-Me-Brofessor*](#32-trust-me-brofessor), [*Angrineer*](#104-angrineer)
@@ -2979,7 +2979,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of carrying a provocation as merchandise: the slogan on the chest, the flag on the truck, the insult on the bumper - worn for the charge it carries rather than for anything it commits the wearer to.
 2. It works because a shirt is a claim with no obligation attached. The take arrives ready-made, the reaction is immediate, nothing is asked of the wearer, and the rent for all of it is paid in what the room now finds normal.
 
-* **Example:** *"The slogan is on the shirt before the story is on the page: the **provocrop** carries this morning's headline as merchandise and has not read past it."*
+* **Example:** *"The slogan is on the shirt before the story is on the page: the **provocrop** carries this morning's headline as merchandise and lets the shirt make the argument."*
 * **Easily confused with:** *Slopagandist* - The slopagandist makes the take; the provocrop buys it by the shirt.
 * **Commits:** [*Appeal to ridicule*](#155-appeal-to-ridicule), [*Thought-terminating cliché*](#157-thought-terminating-cliche), [*Argumentum ad populum*](#156-argumentum-ad-populum), [*Creeping normality*](#163-creeping-normality)
 * **Related Terms:** [*Passoffist*](#141-passoffist), [*Playtriot*](#1-playtriot)
