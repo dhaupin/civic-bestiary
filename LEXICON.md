@@ -260,7 +260,7 @@ The fallacies work the other way round. They are not coinages and are not ours: 
 1. The pattern of invoking a right without its text: liberty asserted as a mood, then applied to a rule the speaker has not read.
 2. It works because rights are real and specific, so a claim that sounds like one is hard to refuse in public - and the specificity only appears when somebody asks which clause.
 
-* **Etymology & Usage Note:** Derived from the traditional verb *retard* (as in *fire-retardant*), signifying an understanding of freedom actively slowed or stunted by external agendas. Because the suffix *-tard* is commonly used online as an ableist slur, readers unfamiliar with this specific root framing may still interpret the word as derogatory without context.
+* **Etymology & Usage Note:** Coined from *free* and *claimant*. A claimant asserts a right, and the assertion is where the argument stops: the text that would turn the claim into a right is left for somebody else to produce. The word is built to sound like a legal category, because the entry is about a legal-sounding claim with nothing behind it.
 * **Example:** *"A rule that applies to everyone, met with a right nobody can quote: the **freeclaimant** asserts the freedom as a mood and leaves the text for somebody else to find."*
 * **Easily confused with:** *Critizen* - The freeclaimant wants no rules; the critizen insists there already are none that apply to him.
 * **Commits:** [*Appeal to nature*](#25-appeal-to-nature), [*Two wrongs make a right*](#96-two-wrongs-make-a-right)
