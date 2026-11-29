@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process'
 // that cannot report is not a gate either, so this line moves with a release and nothing
 // else does. See AGENTS.md for what the next release changes and why the verdict here
 // stays 8/198/1119/0.
-const TRESRIDGE = 'tresridge@1.1.0'
+const TRESRIDGE = 'tresridge@1.2.0'
 
 const args = [
   '--yes',

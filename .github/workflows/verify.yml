@@ -48,6 +48,11 @@ jobs:
       # data/entries through tools/tres-reader.mjs against data/relations.json, so
       # a reference that points at no record is a refusal. Needs no build.
       - run: npm run lint:graph
+      # And the declaration still describes the tree: the same walk, compared
+      # against data/relations.json. A field added to the records without an edge
+      # row, or an edge row for a field nobody writes, is drift. The one
+      # "not inferable" is the fallacies row the naming rule cannot see.
+      - run: npm run lint:graph:drift
       # The eye home is committed state, so the browserless gate can run before
       # any build: every baseline under labs/.eyes/ must be explained by a ledger
       # row, and every row must point at a file that still exists. A baseline
