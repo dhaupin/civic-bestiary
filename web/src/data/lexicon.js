@@ -334,7 +334,7 @@ export const chapters = [
     "note": "The first chapter is about costume. Its species perform a loyalty they do not hold, or claim a liberty they will not extend: the flag on the truck, the pin on the lapel, the word that proves which side you are on. The tells are verbal and sartorial, because a performance is built to be read from a distance by somebody who will never check it. The moves turn an argument into a loyalty test, and the abilities are the machinery that makes the test binding. Read it as a wardrobe, not a roll call.",
     "slugs": [
       "playtriot",
-      "freetard",
+      "freeclaimant",
       "larptarian",
       "critizen",
       "sabotriot",
@@ -460,7 +460,7 @@ export const chapters = [
     "slugs": [
       "xenophobricator",
       "dramagogue",
-      "ragesturbationist",
+      "angrineer",
       "martyrholic",
       "algodemic",
       "plutomartyr",
@@ -722,24 +722,24 @@ export const entries = [
     "committedFrom": []
   },
   {
-    "term": "Freetard",
-    "slug": "freetard",
+    "term": "Freeclaimant",
+    "slug": "freeclaimant",
     "kind": "species",
     "kindLabel": "Species",
-    "source": "data/entries/species/freetard.json",
-    "path": "/species/freetard/",
+    "source": "data/entries/species/freeclaimant.json",
+    "path": "/species/freeclaimant/",
     "chapter": "performative-identity",
     "chapterRoman": "I",
     "chapterTitle": "Performative Identity & Weaponized Liberty",
     "partOfSpeech": "noun",
-    "ipa": "/ˈfriː.tɑːrd/",
+    "ipa": "/ˈfriː.kleɪ.mənt/",
     "position": 2,
     "sort": {
       "impact": 4,
       "abuse": 4,
       "blowback": 4
     },
-    "etymology": "Blend of \"free\" + \"retard\" [verb: to delay, hinder, or impede progress]",
+    "etymology": "Blend of \"free\" + \"claimant\" - one who asserts a freedom as a claim and leaves the text for someone else to produce",
     "identification": [
       {
         "key": "occasion",
@@ -781,16 +781,16 @@ export const entries = [
         "text": "Derived from the traditional verb *retard* (as in *fire-retardant*), signifying an understanding of freedom actively slowed or stunted by external agendas. Because the suffix *-tard* is commonly used online as an ableist slur, readers unfamiliar with this specific root framing may still interpret the word as derogatory without context."
       }
     ],
-    "example": "\"Because his view of liberty was completely **retarded** by partisan talking points, the **freetard** argued that endangering his neighbors was his constitutional right.\"",
+    "example": "\"A rule that applies to everyone, met with a right nobody can quote: the **freeclaimant** asserts the freedom as a mood and leaves the text for somebody else to find.\"",
     "cite": null,
     "summary": "The pattern of invoking a right without its text: liberty asserted as a mood, then applied to a rule the speaker has not read.",
-    "og": "/og/species/freetard.png?v=062c5d0f",
+    "og": "/og/species/freeclaimant.png?v=400b7d23",
     "definition": "The pattern of invoking a right without its text: liberty asserted as a mood, then applied to a rule the speaker has not read.",
     "confusedWith": [
       {
         "term": "Critizen",
         "slug": "critizen",
-        "tell": "The freetard wants no rules; the critizen insists there already are none that apply to him.",
+        "tell": "The freeclaimant wants no rules; the critizen insists there already are none that apply to him.",
         "path": "/species/critizen/",
         "kind": "species"
       }
@@ -930,9 +930,9 @@ export const entries = [
         "kind": "buff"
       },
       {
-        "term": "Freetard",
-        "slug": "freetard",
-        "path": "/species/freetard/",
+        "term": "Freeclaimant",
+        "slug": "freeclaimant",
+        "path": "/species/freeclaimant/",
         "kind": "species"
       }
     ],
@@ -1057,10 +1057,10 @@ export const entries = [
     "definition": "The pattern of treating a shared obligation as something that binds other people: the tax refused on a theory, the summons answered with a citation, the permit argued instead of filed.",
     "confusedWith": [
       {
-        "term": "Freetard",
-        "slug": "freetard",
-        "tell": "The critizen has a theory about why the rule is void; the freetard has a feeling that it should be.",
-        "path": "/species/freetard/",
+        "term": "Freeclaimant",
+        "slug": "freeclaimant",
+        "tell": "The critizen has a theory about why the rule is void; the freeclaimant has a feeling that it should be.",
+        "path": "/species/freeclaimant/",
         "kind": "species"
       }
     ],
@@ -1201,7 +1201,7 @@ export const entries = [
       "It works because a vote is private and a closure is public, and the distance between them is where the explanation usually stops."
     ],
     "notes": [],
-    "example": "\"Cheerfully voting to defund his own town's hospital and public schools just to spite people in another zip code makes him a textbook **sabotriot**.\"",
+    "example": "\"Voting to close the branch you use, because the people who would also lose it are the ones you cannot stand: the **sabotriot** calls that a principle and pays for it in somebody else's currency.\"",
     "cite": null,
     "summary": "The pattern of voting against the service you use: the library closed by the ballot, the clinic defunded by the same hand that needed it.",
     "og": "/og/species/sabotriot.png?v=2525c802",
@@ -1582,10 +1582,10 @@ export const entries = [
     "definition": "The commercial apparatus that converts national identity into subscription content - merch lines, streaming specials, rally tours - where loving the country is something you buy a ticket to watch rather than something you owe the people living in it.",
     "confusedWith": [
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "tell": "The ragesturbationist sells the anger; the patriotainer sells the merchandise that goes with it.",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "tell": "The angrineer sells the anger; the patriotainer sells the merchandise that goes with it.",
+        "path": "/species/angrineer/",
         "kind": "species"
       }
     ],
@@ -3627,9 +3627,9 @@ export const entries = [
       {
         "rel": "commits",
         "label": "Committed by",
-        "term": "Freetard",
-        "slug": "freetard",
-        "path": "/species/freetard/",
+        "term": "Freeclaimant",
+        "slug": "freeclaimant",
+        "path": "/species/freeclaimant/",
         "kind": "species"
       },
       {
@@ -5645,9 +5645,9 @@ export const entries = [
       {
         "rel": "houses",
         "label": "Houses",
-        "term": "Freetard",
-        "slug": "freetard",
-        "path": "/species/freetard/",
+        "term": "Freeclaimant",
+        "slug": "freeclaimant",
+        "path": "/species/freeclaimant/",
         "kind": "species"
       },
       {
@@ -6165,9 +6165,9 @@ export const entries = [
         "kind": "habitat"
       },
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       }
     ],
@@ -9757,7 +9757,7 @@ export const entries = [
       "It works because most principles are asserted rather than written down, so the exemption never has to be argued - only survived. The tell is not the reversal but the speed."
     ],
     "notes": [],
-    "example": "\"After spending years screaming about 'law and order' and 'treason,' the **hypocontortionist** instantly folded himself into a pretzel to insist that Trump's latest authoritarian threat was 'obviously just a joke.'\"",
+    "example": "\"Years of demanding the strictest reading of the rules, then one afternoon of calling the plainest violation 'obviously a joke' - the **hypocontortionist** keeps two standards in the same drawer and hopes nobody opens it.\"",
     "cite": null,
     "summary": "The pattern of holding a principle against opponents and releasing it for allies, with the release performed in public and never mentioned again.",
     "og": "/og/species/hypocontortionist.png?v=9c059485",
@@ -10188,9 +10188,9 @@ export const entries = [
         "kind": "species"
       },
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       }
     ],
@@ -12660,9 +12660,9 @@ export const entries = [
       {
         "rel": "commits",
         "label": "Committed by",
-        "term": "Freetard",
-        "slug": "freetard",
-        "path": "/species/freetard/",
+        "term": "Freeclaimant",
+        "slug": "freeclaimant",
+        "path": "/species/freeclaimant/",
         "kind": "species"
       },
       {
@@ -13461,7 +13461,7 @@ export const entries = [
       "It works because a scapegoat supplies a cause where the real one is diffuse - and a denominator is the one thing a panic never volunteers."
     ],
     "notes": [],
-    "example": "\"Instead of looking at actual administrative data, the **xenophobricator** blamed a tiny immigrant community for draining an entire multi-billion-dollar federal assistance program.\"",
+    "example": "\"A shortfall nobody can explain and a small group close at hand: the **xenophobricator** produces a cause from the nearest difference and never produces the number.\"",
     "cite": null,
     "summary": "The pattern of explaining a complex failure by the presence of a small group: the budget, the waiting list, or the roster attributed to the newest...",
     "og": "/og/species/xenophobricator.png?v=2ff05ab9",
@@ -13484,9 +13484,9 @@ export const entries = [
     ],
     "related": [
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       },
       {
@@ -13613,17 +13613,17 @@ export const entries = [
       "It works because fear is the cheapest way to hold attention, and an emergency is the fastest route to powers that would otherwise need an argument."
     ],
     "notes": [],
-    "example": "\"Turning a routine zoning permit for a minority house of worship into an apocalyptic cable-news segment is peak **dramagogue** behaviour.\"",
+    "example": "\"A routine permit, a changed bus route, a new sign on the corner: the **dramagogue** takes the smallest administrative fact in the room and returns it as the end of a civilisation.\"",
     "cite": null,
     "summary": "The pattern of converting a real worry into an apocalypse: the threat escalated until it explains everything, and the remedy escalated with it.",
     "og": "/og/species/dramagogue.png?v=a7e1aff2",
     "definition": "The pattern of converting a real worry into an apocalypse: the threat escalated until it explains everything, and the remedy escalated with it.",
     "confusedWith": [
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "tell": "The dramagogue sells the apocalypse; the ragesturbationist sells the anger you feel waiting for it.",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "tell": "The dramagogue sells the apocalypse; the angrineer sells the anger you feel waiting for it.",
+        "path": "/species/angrineer/",
         "kind": "species"
       }
     ],
@@ -13718,24 +13718,24 @@ export const entries = [
     "committedFrom": []
   },
   {
-    "term": "Ragesturbationist",
-    "slug": "ragesturbationist",
+    "term": "Angrineer",
+    "slug": "angrineer",
     "kind": "species",
     "kindLabel": "Species",
-    "source": "data/entries/species/ragesturbationist.json",
-    "path": "/species/ragesturbationist/",
+    "source": "data/entries/species/angrineer.json",
+    "path": "/species/angrineer/",
     "chapter": "fearmongering-grift",
     "chapterRoman": "IV",
     "chapterTitle": "Fearmongering, Grift & Algorithmic Radicalization",
     "partOfSpeech": "noun",
-    "ipa": "/ˌreɪdʒ.stərˈbeɪ.ʃən.ɪst/",
+    "ipa": "/ˌæŋ.ɡrɪˈnɪər/",
     "position": 3,
     "sort": {
       "impact": 3,
       "abuse": 4,
       "blowback": 2
     },
-    "etymology": "Blend of \"rage\" + \"masturbation\" + \"-ist\"",
+    "etymology": "Blend of \"anger\" + \"engineer\" - one who builds anger on a schedule and invoices the attention",
     "identification": [
       {
         "key": "occasion",
@@ -13772,16 +13772,16 @@ export const entries = [
       "It works because outrage travels further than explanation and needs no conclusion - so the one thing it must never supply is the thing that would end it."
     ],
     "notes": [],
-    "example": "\"He has zero intention of fixing the issue he screams about every night; he's a full-time **ragesturbationist** getting off on ad revenue and engagement while his followers burn down their own communities.\"",
+    "example": "\"A segment built to end at the break, a grievance renewed on schedule, a remedy that never arrives: the **angrineer** manufactures the anger and invoices the attention.\"",
     "cite": null,
     "summary": "The pattern of producing anger as a product: the segment timed to the break, the grievance renewed on schedule, the remedy never named.",
-    "og": "/og/species/ragesturbationist.png?v=8200c4f9",
+    "og": "/og/species/angrineer.png?v=a6e4b5f5",
     "definition": "The pattern of producing anger as a product: the segment timed to the break, the grievance renewed on schedule, the remedy never named.",
     "confusedWith": [
       {
         "term": "Dramagogue",
         "slug": "dramagogue",
-        "tell": "The dramagogue wants your fear; the ragesturbationist wants your feed.",
+        "tell": "The dramagogue wants your fear; the angrineer wants your feed.",
         "path": "/species/dramagogue/",
         "kind": "species"
       }
@@ -13901,7 +13901,7 @@ export const entries = [
       "It works because suffering cannot be measured in public, so the argument is moved to ground where no evidence can be produced - and the criticism is left unanswered while it is being deplored."
     ],
     "notes": [],
-    "example": "\"Living comfortably in a safe suburb while claiming that public libraries, immigrants, and trans kids are personally oppressing him is peak **martyrholic** behaviour.\"",
+    "example": "\"Comfortable, unharmed, and entirely certain the library, the school board, and the weather report are all aimed at him personally - the **martyrholic** needs a wound the way other people need a reason.\"",
     "cite": null,
     "summary": "The pattern of meeting a criticism with a wound: the accurate point answered by the size of the speaker's suffering.",
     "og": "/og/species/martyrholic.png?v=7ae44fba",
@@ -14060,9 +14060,9 @@ export const entries = [
         "kind": "species"
       },
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       }
     ],
@@ -14376,9 +14376,9 @@ export const entries = [
     ],
     "related": [
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       },
       {
@@ -15304,9 +15304,9 @@ export const entries = [
       {
         "rel": "houses",
         "label": "Houses",
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       },
       {
@@ -16070,9 +16070,9 @@ export const entries = [
         "kind": "habitat"
       },
       {
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       }
     ],
@@ -16088,9 +16088,9 @@ export const entries = [
       {
         "rel": "houses",
         "label": "Houses",
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       },
       {
@@ -17454,9 +17454,9 @@ export const entries = [
       {
         "rel": "commits",
         "label": "Committed by",
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       },
       {
@@ -17637,9 +17637,9 @@ export const entries = [
       {
         "rel": "commits",
         "label": "Committed by",
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       },
       {
@@ -18893,7 +18893,7 @@ export const entries = [
       "It works because a shirt is a claim with no obligation attached. The take arrives ready-made, the reaction is immediate, nothing is asked of the wearer, and the rent for all of it is paid in what the room now finds normal."
     ],
     "notes": [],
-    "example": "\"Tucked into dad jeans at the hardware store, the **provocrop** was wearing this morning's headline and had not read past it.\"",
+    "example": "\"The slogan is on the shirt before the story is on the page: the **provocrop** carries this morning's headline as merchandise and has not read past it.\"",
     "cite": null,
     "summary": "The pattern of carrying a provocation as merchandise: the slogan on the chest, the flag on the truck, the insult on the bumper - worn...",
     "og": "/og/species/provocrop.png?v=de1e0c73",
@@ -24940,9 +24940,9 @@ export const entries = [
       {
         "rel": "counters",
         "label": "Counters",
-        "term": "Freetard",
-        "slug": "freetard",
-        "path": "/species/freetard/",
+        "term": "Freeclaimant",
+        "slug": "freeclaimant",
+        "path": "/species/freeclaimant/",
         "kind": "species"
       }
     ],
@@ -25835,9 +25835,9 @@ export const entries = [
       {
         "rel": "counters",
         "label": "Counters",
-        "term": "Ragesturbationist",
-        "slug": "ragesturbationist",
-        "path": "/species/ragesturbationist/",
+        "term": "Angrineer",
+        "slug": "angrineer",
+        "path": "/species/angrineer/",
         "kind": "species"
       },
       {

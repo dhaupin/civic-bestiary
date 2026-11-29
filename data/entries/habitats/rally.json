@@ -24,7 +24,7 @@
   "related": [
     "Playtriot",
     "Pseudo-event",
-    "Ragesturbationist"
+    "Angrineer"
   ],
   "edges": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "rel": "houses",
-      "to": "Ragesturbationist"
+      "to": "Angrineer"
     },
     {
       "rel": "houses",

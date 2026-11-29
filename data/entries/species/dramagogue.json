@@ -16,8 +16,8 @@
   "counter": "Ask for one verifiable thing: a name, a date, a document. An apocalypse on a schedule never survives a specific question.",
   "confused_with": [
     {
-      "term": "Ragesturbationist",
-      "tell": "The dramagogue sells the apocalypse; the ragesturbationist sells the anger you feel waiting for it."
+      "term": "Angrineer",
+      "tell": "The dramagogue sells the apocalypse; the angrineer sells the anger you feel waiting for it."
     }
   ],
   "senses": [
@@ -25,7 +25,7 @@
     "It works because fear is the cheapest way to hold attention, and an emergency is the fastest route to powers that would otherwise need an argument."
   ],
   "notes": [],
-  "example": "*\"Turning a routine zoning permit for a minority house of worship into an apocalyptic cable-news segment is peak **dramagogue** behaviour.\"*",
+  "example": "*\"A routine permit, a changed bus route, a new sign on the corner: the **dramagogue** takes the smallest administrative fact in the room and returns it as the end of a civilisation.\"*",
   "related": [
     "Xenophobricator",
     "Martyrholic",

@@ -1,11 +1,11 @@
 {
-  "term": "Freetard",
+  "term": "Freeclaimant",
   "kind": "species",
   "chapter": "performative-identity",
   "position": 2,
   "part_of_speech": "noun",
-  "ipa": "/ˈfriː.tɑːrd/",
-  "etymology": "Blend of \"free\" + \"retard\" [verb: to delay, hinder, or impede progress]",
+  "ipa": "/ˈfriː.kleɪ.mənt/",
+  "etymology": "Blend of \"free\" + \"claimant\" - one who asserts a freedom as a claim and leaves the text for someone else to produce",
   "occasion": "A rule that applies to everyone, and a person who has just found out it applies to them.",
   "call": "\"It's a free country.\"",
   "tell": [
@@ -17,7 +17,7 @@
   "confused_with": [
     {
       "term": "Critizen",
-      "tell": "The freetard wants no rules; the critizen insists there already are none that apply to him."
+      "tell": "The freeclaimant wants no rules; the critizen insists there already are none that apply to him."
     }
   ],
   "senses": [
@@ -30,7 +30,7 @@
       "text": "Derived from the traditional verb *retard* (as in *fire-retardant*), signifying an understanding of freedom actively slowed or stunted by external agendas. Because the suffix *-tard* is commonly used online as an ableist slur, readers unfamiliar with this specific root framing may still interpret the word as derogatory without context."
     }
   ],
-  "example": "*\"Because his view of liberty was completely **retarded** by partisan talking points, the **freetard** argued that endangering his neighbors was his constitutional right.\"*",
+  "example": "*\"A rule that applies to everyone, met with a right nobody can quote: the **freeclaimant** asserts the freedom as a mood and leaves the text for somebody else to find.\"*",
   "related": [
     "LARPtarian",
     "Playtriot"
