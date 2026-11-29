@@ -4115,7 +4115,7 @@ export const entries = [
       "It works because a bad argument costs nothing to make and something to answer, so the exchange is won by whoever is willing to spend less."
     ],
     "notes": [],
-    "example": "\"You can't have a productive discussion with a **sophistroll**; the second you disprove his point, he'll pivot to three different straw men and an ad hominem attack.\"",
+    "example": "\"Answer the claim and the reply is a straw man; ask for the evidence and the reply is another question: the **sophistroll** argues to exhaust the exchange rather than settle it.\"",
     "cite": null,
     "summary": "The pattern of arguing to exhaust rather than to settle: a fallacy deployed, a subject changed, a request for evidence answered with another request.",
     "og": "/og/species/sophistroll.png?v=97694d18",
@@ -4857,7 +4857,7 @@ export const entries = [
       "It works because a phrase is faster than a document and travels without its context, so repeating it costs nothing and answering it costs a reading."
     ],
     "notes": [],
-    "example": "\"Even after being shown primary court records and decades of peer-reviewed data, the **bleatkeeper** dismissed it all as 'fake news' and patronizingly told the researcher to 'wake up and learn how the world actually works.'\"",
+    "example": "\"Primary court records on one side, 'fake news' on the other, and then the instruction to 'wake up and learn how the world actually works': the **bleatkeeper** answers a document with a phrase, and repeats the phrase as though it were the document.\"",
     "cite": null,
     "summary": "The pattern of answering a document with a phrase: the correction repeated as though it were the error, the evidence met with a slogan about evidence.",
     "og": "/og/species/bleatkeeper.png?v=b4a3522f",
@@ -14360,7 +14360,7 @@ export const entries = [
       "It works because volume beats verification on a time budget - a fact-checker answers one item while the pipeline ships twenty - so the race is lost before it is run."
     ],
     "notes": [],
-    "example": "\"Twelve accounts, one prompt, four hundred posts a day - the **slopagandist** doesn't believe the story, he just ships it.\"",
+    "example": "\"Twelve accounts, one prompt, four hundred posts before lunch: the **slopagandist** ships what nobody has read, at a speed that makes reading it somebody else's problem.\"",
     "cite": null,
     "summary": "The pattern of publishing at the speed of the feed: the claim generated, the byline optional, the correction never written because nobody was...",
     "og": "/og/species/slopagandist.png?v=0f377e22",
